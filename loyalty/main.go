@@ -1,7 +1,6 @@
 package main
 
 import (
-	"os"
 	"awesomeProject/internal/domain/repository/basketrepo"
 	"awesomeProject/internal/domain/repository/userrepo"
 	"awesomeProject/internal/infra/http/handler"
@@ -11,6 +10,7 @@ import (
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 	"log"
+	"os"
 )
 
 func main() {
