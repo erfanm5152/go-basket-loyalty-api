@@ -1,13 +1,13 @@
 package usersql
 
 import (
-	"os"
 	"awesomeProject/internal/domain/model"
 	"awesomeProject/internal/domain/repository/userrepo"
 	"context"
 	"github.com/golang-jwt/jwt"
 	"github.com/labstack/echo/v4"
 	"gorm.io/gorm"
+	"os"
 	"time"
 )
 

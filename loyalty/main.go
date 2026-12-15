@@ -14,6 +14,9 @@ import (
 )
 
 func main() {
+	if os.Getenv("BASKET_JWT_SECRET") == "" {
+		panic("Set BASKET_JWT_SECRET to a local signing key")
+	}
 	if os.Getenv("BASKET_DATABASE_DSN") == "" {
 		panic("Set BASKET_DATABASE_DSN to a PostgreSQL connection string")
 	}
